@@ -95,3 +95,19 @@ A tall 3:4 intimate nostalgic anime memory portrait photographed through a softl
 - **水波焦散**：`shimmering liquid light caustics dancing across face and fabric`
 - **棱镜色散**：`sharp prismatic crystal light beam with delicate spectral rainbow dispersion`
 - **回忆柔焦滤镜**：`dreamy soft-focus memory haze, warm vintage film light leak at frame edge, creamy optical halation, subtle 35mm analog grain`
+
+---
+
+## 四、极致青红过曝逆光测试精选（适配重光效精调版工作流）
+
+### 13. 深夜极光冰湖 · 青红爆裂逆光（`Krea2-白垩光标准档`）
+
+```text
+A tall 3:4 hyper-luminous, high-contrast anime illustration of Phrolova standing in a dark mirror-still midnight lake beneath an exploding curtain of blinding electric-cyan and crimson-red aurora borealis. Phrolova is the sole character, preserving her canonical identity: long deep teal hair with voluminous waves, fiercely glowing heterochromatic eyes with one vivid crimson iris and one emerald-green iris, a sheer translucent lace veil cascading over her head and shoulders, and a flowing dark gothic evening dress. Captured in an intimate three-quarter back-turned medium shot as she glances sharply over her shoulder toward the viewer, her face cast in dramatic deep silhouette shadow with only her eyes and pale chin catching glowing highlights. Blinding overexposed white-cyan backlighting erupts directly behind her neck and veil, turning the translucent lace edges and flying hair strands into scorching luminous light, while intense neon-crimson rim light slashes across her shoulder, ribbon, and dress folds. Rippling dark water below blazes with saturated electric-cyan and neon-red reflections. Dramatic anime cel-shadow contrast with dazzling optical bloom, radiant light flares, starry night sky, razor-sharp eyes, no text, no watermark, masterpiece.
+```
+
+### 14. 红蓝爆光先锋杂志封面（`Krea2-平面设计档`）
+
+```text
+A tall 3:4 high-contrast Japanese editorial anime magazine cover of Phrolova sculpted by blinding electric-cyan and neon-crimson backlit rim lighting against a pitch-black matte studio void. Phrolova is the sole character, preserving her canonical identity: long deep teal hair with voluminous waves, glowing heterochromatic eyes with one crimson iris and one emerald-green iris, a sheer black lace veil over her forehead, and a dark high-collared gothic outfit. Filling most of the vertical frame in a striking chest-up portrait, her face sits in moody cool shadow so her glowing eyes and pale cheek pop vividly, while intense overexposed cyan-white backlight burns through her translucent lace veil and floating hair waves, paired with sharp glowing crimson edge light tracing her cheek, collarbone, and sleeves. Across the top behind her hair crown sits oversized crisp warm-white serif masthead typography reading "AURORA", balanced by ultra-thin crimson technical framing lines and tiny minimal magazine cover marks at the corners. Dazzling neon highlight bloom, crisp anime linework, deep velvety blacks, collector's edition editorial poster, masterpiece.
+```
